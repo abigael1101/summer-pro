@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.python-version
+venv/
+.venv/
+ENV/
+env/
+*.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+npm-debug.log*
+
+# Vite build
+dist/
+
+# Logs
+*.log
+
+# Misc
+coverage/
+*.cover
+.cache/
+
+# Frontend local env
+frontend/node_modules/
