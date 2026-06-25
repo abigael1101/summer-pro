@@ -98,7 +98,7 @@ function App() {
       const ctx = canvas.getContext('2d');
 
       // Black background
-      ctx.fillStyle = '#000000';
+      ctx.fillStyle = '#111827';
       ctx.fillRect(0, 0, 256, 256);
 
       if (type === 'circle') {
@@ -415,30 +415,30 @@ function App() {
                   <div className="demo-images-grid">
                     <button className="demo-image-card" onClick={() => handleSyntheticSelect('circle')}>
                       <div className="demo-label">Circle</div>
-                      <div style={{background: '#000', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-                        <div style={{width: '40px', height: '40px', borderRadius: '50%', background: '#fff'}}></div>
+                      <div style={{background: 'rgba(255,255,255,0.85)', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '14px'}}>
+                        <div style={{width: '40px', height: '40px', borderRadius: '50%', background: '#f8fafc'}}></div>
                       </div>
                     </button>
 
                     <button className="demo-image-card" onClick={() => handleSyntheticSelect('rect')}>
                       <div className="demo-label">Square</div>
-                      <div style={{background: '#000', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-                        <div style={{width: '40px', height: '40px', background: '#fff'}}></div>
+                      <div style={{background: 'rgba(255,255,255,0.85)', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '14px'}}>
+                        <div style={{width: '40px', height: '40px', background: '#f8fafc', borderRadius: '10px'}}></div>
                       </div>
                     </button>
 
                     <button className="demo-image-card" onClick={() => handleSyntheticSelect('pattern')}>
                       <div className="demo-label">Complex Shapes</div>
-                      <div style={{background: '#000', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-                        <div style={{width: '24px', height: '24px', background: '#fff', marginRight: '4px'}}></div>
-                        <div style={{width: '24px', height: '24px', borderRadius: '50%', background: '#fff'}}></div>
+                      <div style={{background: 'rgba(255,255,255,0.85)', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '14px'}}>
+                        <div style={{width: '24px', height: '24px', background: '#f8fafc', marginRight: '4px', borderRadius: '8px'}}></div>
+                        <div style={{width: '24px', height: '24px', borderRadius: '50%', background: '#f8fafc', border: '1px solid rgba(167, 139, 250, 0.3)'}}></div>
                       </div>
                     </button>
 
                     <button className="demo-image-card" onClick={() => handleSyntheticSelect('gradient')}>
                       <div className="demo-label">Noisy Gradient</div>
-                      <div style={{background: 'linear-gradient(45deg, #111, #555)', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-                        <div style={{width: '30px', height: '30px', borderRadius: '50%', background: '#fff', border: '1px solid #777'}}></div>
+                      <div style={{background: 'linear-gradient(135deg, rgba(167, 139, 250, 0.12), rgba(125, 211, 252, 0.10))', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '14px'}}>
+                        <div style={{width: '30px', height: '30px', borderRadius: '50%', background: '#f8fafc', border: '1px solid rgba(148, 163, 184, 0.3)'}}></div>
                       </div>
                     </button>
                   </div>
@@ -618,7 +618,7 @@ function App() {
                     )}
                     {activePipelineNode === 2 && (
                       <div style={{textAlign: 'center', width: '100%'}}>
-                        <div className="flex-center" style={{height: '200px', flexDirection: 'column', background: 'rgba(0,0,0,0.2)', borderRadius: '12px', border: '1px solid var(--card-border)', gap: '12px'}}>
+                        <div className="flex-center" style={{height: '200px', flexDirection: 'column', background: 'rgba(249, 250, 251, 0.9)', borderRadius: '18px', border: '1px solid rgba(167, 139, 250, 0.25)', gap: '12px', color: 'var(--text-main)'}}>
                           <div style={{fontSize: '3rem'}}>⚡ ⚡ ⚡</div>
                           <span style={{fontFamily: 'monospace', color: 'var(--color-accent)'}}>Poisson Rate Encoding</span>
                           <span style={{fontSize: '0.8rem', color: 'var(--text-muted)'}}>Pixel 255 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]</span>
@@ -634,7 +634,7 @@ function App() {
                     )}
                     {activePipelineNode === 3 && (
                       <div style={{textAlign: 'center', width: '100%'}}>
-                        <div className="flex-center" style={{height: '200px', flexDirection: 'column', background: 'rgba(0,0,0,0.2)', borderRadius: '12px', border: '1px solid var(--card-border)', gap: '12px'}}>
+                        <div className="flex-center" style={{height: '200px', flexDirection: 'column', background: 'rgba(249, 250, 251, 0.9)', borderRadius: '18px', border: '1px solid rgba(167, 139, 250, 0.25)', gap: '12px', color: 'var(--text-main)'}}>
                           <div style={{fontSize: '3rem'}}>🧠</div>
                           <span style={{fontFamily: 'monospace', color: 'var(--color-primary)'}}>Leaky Integrate-and-Fire Model</span>
                           <span style={{fontSize: '0.8rem', color: 'var(--text-muted)'}}>V(t) = V(t-1) · (1 - λ) + Isyn(t)</span>
@@ -722,7 +722,7 @@ function App() {
                       </div>
                     </div>
 
-                    <div className="glass-card" style={{marginTop: '24px', background: 'rgba(255,255,255,0.01)', borderStyle: 'dashed', padding: '16px'}}>
+                    <div className="glass-card" style={{marginTop: '24px', background: 'rgba(249, 250, 251, 0.8)', borderStyle: 'dashed', borderColor: 'rgba(167, 139, 250, 0.25)', padding: '16px'}}>
                       <h4 style={{fontSize: '0.95rem', color: 'var(--color-secondary)'}}>Theoretical Context</h4>
                       <p style={{fontSize: '0.8rem', color: 'var(--text-muted)', lineHeight: '1.4', marginTop: '6px'}}>
                         Poisson encoding generates spikes at random times, where the average firing rate is proportional to the pixel value.
@@ -916,7 +916,7 @@ function App() {
                   Plots the membrane potential $V(t)$ over the simulation timeframe. If a curve touches the threshold ($V = {threshold.toFixed(1)}$), it triggers an edge spike, and the voltage resets back to $0$.
                 </p>
 
-                <div style={{background: 'rgba(0,0,0,0.25)', borderRadius: '12px', border: '1px solid var(--card-border)', padding: '20px'}}>
+                <div style={{background: 'rgba(255,255,255,0.82)', borderRadius: '16px', border: '1px solid rgba(167, 139, 250, 0.25)', padding: '20px'}}>
                   <svg width="100%" height="220" style={{overflow: 'visible'}}>
                     {/* Grid Lines */}
                     {[0, 0.25, 0.5, 0.75, 1.0].map((val) => {
@@ -1252,7 +1252,7 @@ function App() {
                       <td>{results.metrics.canny.f1}%</td>
                       <td>{results.metrics.canny.time_ms} ms</td>
                     </tr>
-                    <tr style={{background: 'rgba(139, 92, 246, 0.08)', fontWeight: 'bold'}}>
+                    <tr style={{background: 'rgba(167, 139, 250, 0.13)', fontWeight: 'bold'}}>
                       <td className="text-snn">Spiking Neural Network (SNN)</td>
                       <td className="text-snn">{results.metrics.snn.accuracy}%</td>
                       <td className="text-snn">{results.metrics.snn.precision}%</td>
